@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#09162e">
+  <title>Digital Premium | ডিজিটাল পণ্য</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="logo" href="./">DIGITAL <b>PREMIUM</b></a>
+  <nav><a href="#products">প্রোডাক্ট</a><a href="#how">কেনাকাটার নিয়ম</a><a href="#account">আমার অ্যাকাউন্ট</a></nav>
+  <button id="cart-open" class="gold-btn">কার্ট <span id="cart-count">0</span></button>
+</header>
+<section class="hero">
+  <div class="hero-copy"><span class="eyebrow">YOUR DIGITAL MARKETPLACE</span>
+    <h1>ডিজিটাল কাজ হোক<br><em>আরও স্মার্ট</em></h1>
+    <p>CV, Canva টেমপ্লেট, সোশ্যাল মিডিয়া ডিজাইন ও প্রয়োজনীয় ডিজিটাল রিসোর্স—সব এক জায়গায়।</p>
+    <a class="gold-btn" href="#products">প্রোডাক্ট দেখুন</a>
+  </div>
+  <div class="hero-art"><div class="dp-mark">DP<span>.</span></div><strong>Create. Grow. Succeed.</strong><small>Premium digital products</small></div>
+</section>
+<main>
+  <section id="products" class="section">
+    <div class="section-title"><div><span class="eyebrow">OUR COLLECTION</span><h2>ডিজিটাল প্রোডাক্ট</h2></div>
+      <input id="search" class="search" placeholder="প্রোডাক্ট খুঁজুন..." aria-label="প্রোডাক্ট খুঁজুন">
+    </div>
+    <div id="category-list" class="chips"><button class="chip active" data-category="সব">সব</button></div>
+    <div id="product-grid" class="product-grid"><div class="empty">প্রোডাক্ট লোড হচ্ছে...</div></div>
+  </section>
+  <section id="how" class="how section">
+    <span class="eyebrow">SIMPLE PROCESS</span><h2>কেনাকাটার নিয়ম</h2>
+    <div class="steps"><article><b>01</b><h3>প্রোডাক্ট বাছাই</h3><p>পছন্দের ডিজিটাল পণ্য কার্টে যোগ করুন।</p></article>
+    <article><b>02</b><h3>অর্ডার করুন</h3><p>অ্যাকাউন্টে লগইন করে অর্ডার জমা দিন।</p></article>
+    <article><b>03</b><h3>ডেলিভারি নিন</h3><p>পেমেন্ট যাচাইয়ের পর অর্ডার পেজে ডেলিভারি লিংক পাবেন।</p></article></div>
+  </section>
+  <section id="account" class="section account">
+    <div><span class="eyebrow">CUSTOMER AREA</span><h2>আমার অ্যাকাউন্ট</h2><p class="muted">লগইন করে অর্ডার ও ডেলিভারির অবস্থা দেখুন।</p></div>
+    <div class="account-box">
+      <div id="auth-panel">
+        <input id="email" type="email" placeholder="ইমেইল" autocomplete="email">
+        <input id="password" type="password" placeholder="পাসওয়ার্ড" autocomplete="current-password">
+        <div class="button-row"><button id="login" class="gold-btn">লগইন</button><button id="signup" class="ghost-btn">নতুন অ্যাকাউন্ট</button></div>
+      </div>
+      <div id="user-panel" hidden><p id="user-email"></p><button id="logout" class="ghost-btn">লগআউট</button></div>
+      <p id="auth-message" class="message" aria-live="polite"></p>
+    </div>
+    <div id="orders-area" class="orders-area"></div>
+  </section>
+  <section id="admin" class="section admin" hidden>
+    <span class="eyebrow">STORE CONTROL</span><h2>অ্যাডমিন ড্যাশবোর্ড</h2>
+    <div class="admin-grid">
+      <form id="product-form" class="panel">
+        <h3 id="form-heading">নতুন প্রোডাক্ট যোগ করুন</h3>
+        <input id="p-name" required placeholder="প্রোডাক্টের নাম">
+        <input id="p-category" required placeholder="ক্যাটাগরি">
+        <input id="p-price" required type="number" min="0" step="0.01" placeholder="দাম (BDT)">
+        <input id="p-image" type="url" placeholder="Preview image URL (ঐচ্ছিক)">
+        <textarea id="p-description" required placeholder="প্রোডাক্টের বিবরণ"></textarea>
+        <label class="check"><input id="p-active" type="checkbox" checked> ওয়েবসাইটে দেখান</label>
+        <div class="button-row"><button class="gold-btn" type="submit">সেভ করুন</button><button id="form-reset" class="ghost-btn" type="button">রিসেট</button></div>
+        <p id="product-message" class="message"></p>
+      </form>
+      <div class="panel"><h3>অর্ডার ম্যানেজমেন্ট</h3><p class="muted">পেমেন্ট নিজে যাচাই করুন। এরপর ডেলিভারি URL যোগ করে Delivered করুন।</p><div id="admin-orders"></div></div>
+    </div>
+    <h3>প্রোডাক্ট তালিকা</h3><div id="admin-products"></div>
+  </section>
+</main>
+<footer><strong>DIGITAL <em>PREMIUM</em></strong><p>Premium Digital Products Store</p><small>ডিজিটাল পণ্য কেনার আগে বিবরণ ও ব্যবহারের লাইসেন্স দেখে নিন।</small></footer>
+<div id="cart-drawer" class="drawer" aria-hidden="true"><div class="drawer-head"><h2>আপনার কার্ট</h2><button id="cart-close" class="close">×</button></div>
+  <div id="cart-items"></div><div class="cart-total">মোট: <b id="cart-total">৳0</b></div>
+  <button id="checkout" class="gold-btn full">অর্ডার নিশ্চিত করুন</button><p id="cart-message" class="message"></p>
+</div><div id="scrim" class="scrim"></div>
+<div id="toast" class="toast" role="status"></div>
+<script type="module" src="./app.js"></script>
+</body></html>
